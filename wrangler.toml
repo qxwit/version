@@ -1,17 +1,16 @@
 #:schema node_modules/wrangler/config-schema.json
-name = "version-immich-app"
+name = "luma-version"
 main = "src/index.ts"
 compatibility_date = "2025-09-16"
 compatibility_flags = ["nodejs_compat"]
 
 [[d1_databases]]
 binding = "VERSION_DB"
-database_name = "version-db"
-database_id = "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+database_name = "luma-version-db"
+database_id = "f441173f-7e9a-4aa4-a4e2-f3d843fb06e9"
 
 [triggers]
 crons = ["*/30 * * * *", "0 3 * * *"]
 
 [vars]
 ENVIRONMENT = ""
-GITHUB_WEBHOOK_SECRET = "test-secret"
