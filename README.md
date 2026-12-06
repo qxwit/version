@@ -80,3 +80,4 @@ Metrics go to FUTO's o11y stack under `project=version`, and a series about one 
 
 Cloudflare deployment trigger.
 
+D1 Deployment trigger test
